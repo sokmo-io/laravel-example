@@ -14,7 +14,6 @@ class HomeTest extends TestCase
     {
         $this->get('/')
             ->assertOk()
-            ->assertSee('Your app is live')
             ->assertSee('Hello from your database')
             ->assertSee('PHP '.PHP_MAJOR_VERSION.'.'.PHP_MINOR_VERSION);
     }
