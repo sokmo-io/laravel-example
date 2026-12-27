@@ -7,7 +7,7 @@ A small Laravel app to deploy first with [Sokmo](https://sokmo.io). It shows one
 1. Choose **Use this template** → **Create a new repository**.
 2. In Sokmo, open **Connections** → **GitHub** and allow the new repository.
 3. Choose **Create a site** and pick the repository. Every field has a suggestion.
-4. Choose **Deploy now**, or push a change to `main`.
+4. Choose **Deploy now** once. After that, a push to `main` goes live by itself.
 
 The guide [Your first site](https://sokmo.io/docs/first-deploy) shows each step.
 
